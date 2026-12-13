@@ -279,8 +279,8 @@ background = black
 foreground = red
 gradient = 1
 gradient_count = 2
-gradient_color_1 = '#4d010d'
-gradient_color_2 = '#3a151c'
+gradient_color_1 = '#1E4EEB'
+gradient_color_2 = '#96A8F8'
 # If both vertical and horizontal gradients are enabled, the vertical one will be blended in this direction.
 # Can be 'up', 'down', 'left' or 'right'. 'up' means the vertical gradient will be blended in from
 # bottom to top. I.e. the bottom will only be the horizontal
@@ -295,8 +295,8 @@ gradient_color_2 = '#3a151c'
 [smoothing]
 
 # Disables or enables the so-called "Monstercat smoothing" with or without "waves". Set to 0 to disable.
-; monstercat = 0
-; waves = 0
+; monstercat = 1
+; waves = 1
 
 # Noise reduction, int 0 - 100. default 77
 # the raw visualization is very noisy, this factor adjusts the integral and gravity filters to keep the signal smooth
