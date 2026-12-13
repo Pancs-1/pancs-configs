@@ -2,6 +2,14 @@ vim.g.mapleader = " "
 vim.keymap.set("n", "<leader>cd", vim.cmd.Ex)
 vim.keymap.set("n", "<leader>e", ":Lexplore<CR>", { desc = "Toggle file explorer" })
 
+vim.keymap.set('t', '<Esc><Esc>', '<C-\\><C-n>', { desc = 'Exit terminal mode' })
+vim.keymap.set('n', '<leader>t', '<cmd>botright split | resize 12 | term<CR>i', { desc = 'Open bottom terminal' })
+
+-- Moving through splits inside of nvim
+vim.keymap.set("n", "<M-h>", "<C-w>h", { desc = "Move to left split" })
+vim.keymap.set("n", "<M-j>", "<C-w>j", { desc = "Move to bottom split" })
+vim.keymap.set("n", "<M-k>", "<C-w>k", { desc = "Move to top split" })
+vim.keymap.set("n", "<M-l>", "<C-w>l", { desc = "Move to right split" })
 
 vim.api.nvim_create_autocmd("LspAttach", {
   group = vim.api.nvim_create_augroup("UserLspConfig", { clear = true }),
