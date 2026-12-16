@@ -22,9 +22,22 @@ hl.config({
 
 hl.gesture({
     fingers = 3,
-    direction = "horizontal",
+    direction = "vertical",
+    scale = 4.5,
     action = "workspace"
 })
+
+hl.gesture({
+    fingers = 3,
+    direction = "horizontal",
+    scale = 4,
+    action = "scroll_move",
+})
+
+
+local scroll_speed = 2.5 -- Increase (e.g., 3.5) if still slow, decrease if too fast
+
+
 
 -- Example per-device config
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more

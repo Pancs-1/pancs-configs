@@ -1,24 +1,25 @@
-/* Color Palette extracted from the wallpaper:
-   - Ice White Glass: rgba(246, 249, 255, 0.88)
-   - Deep Petal Cobalt: #254edb
-   - Periwinkle Blue: #6e85d6
-   - Soft Lavender Tint: #dce4fa
-   - Deep Navy Text: #1a2138
-   - Auburn/Terracotta Accent (Hair): #c86d51
+/* Dark Mode Palette (adapted from wallpaper):
+   - Deep Obsidian Glass: rgba(13, 16, 26, 0.90)
+   - Ice White Text: #f0f4ff
+   - Electric Cobalt Accent: #3b6eff
+   - Bright Periwinkle: #8aa4ff
+   - Muted Slate: #69759c
+   - Warm Terracotta/Coral (Hair Accent): #e88468
 */
 
 * {
     font-family: "JetBrainsMono Nerd Font", "Inter", sans-serif;
-    font-size: 13px;   /* Reduced from 13px */
+    font-size: 11px;
     font-weight: 600;
     border: none;
     border-radius: 0;
     min-height: 0;
+    min-width: 0;
 }
 
 window#waybar {
     background: transparent;
-    color: #1a2138;
+    color: #f0f4ff;
 }
 
 /* Base Pill Styling for all module groups */
@@ -29,11 +30,13 @@ window#waybar {
 #network,
 #tray,
 #custom-swaync {
-    background-color: rgba(246, 249, 255, 0.88);
-    border: 1.5px solid rgba(110, 133, 214, 0.45);
-    border-radius: 16px;
-    padding: 4px 14px;
-    box-shadow: 0 4px 12px rgba(26, 48, 128, 0.12);
+    background-color: rgba(13, 16, 26, 0.90);
+    border: 1px solid rgba(110, 133, 214, 0.35);
+    border-radius: 8px;
+    padding: 0px 8px;
+    margin-top: 0px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
     transition: all 0.25s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
@@ -42,97 +45,98 @@ window#waybar {
 #pulseaudio:hover,
 #network:hover,
 #custom-swaync:hover {
-    background-color: rgba(255, 255, 255, 0.96);
-    border-color: #254edb;
+    background-color: rgba(24, 30, 48, 0.96);
+    border-color: #5280ff;
 }
 
 /* --- Workspaces --- */
 #workspaces {
-    padding: 4px 8px;
+    padding: 0px 4px;
 }
 
 #workspaces button {
-    padding: 0 8px;
-    margin: 0 2px;
-    border-radius: 12px;
-    color: #6e85d6;
+    padding: 0px 5px;
+    margin: 5px 1px;
+    min-height: 0;
+    border-radius: 6px;
+    color: #8aa4ff;
     background: transparent;
     transition: all 0.2s ease;
 }
 
 #workspaces button:hover {
-    background: rgba(110, 133, 214, 0.15);
-    color: #254edb;
+    background: rgba(138, 164, 255, 0.15);
+    color: #ffffff;
 }
 
 #workspaces button.active {
     background: linear-gradient(135deg, #254edb, #4e73f8);
     color: #ffffff;
-    padding: 0 12px;
+    padding: 0px 8px;
 }
 
 #workspaces button.urgent {
-    background-color: #c86d51;
-    color: #ffffff;
+    background-color: #e88468;
+    color: #0d101a;
 }
 
 /* --- Center Clock --- */
 #clock {
-    color: #1a2138;
-    border-bottom: 2px solid #254edb;
+    color: #f0f4ff;
+    border-bottom: 2px solid #4e73f8;
 }
 
 /* --- Grouped Diagnostics Pill --- */
 #diagnostics {
-    padding: 4px 12px;
+    padding: 0px 6px;
 }
 
 #cpu,
 #memory,
 #temperature,
 #battery {
-    padding: 0 8px;
-    color: #2c385e;
+    padding: 0px 5px;
+    color: #dce4fa;
 }
 
 #cpu {
-    color: #254edb;
+    color: #6b93ff;
 }
 
 #memory {
-    color: #3f62e0;
+    color: #9cb2ff;
 }
 
 #temperature.critical,
 #battery.critical {
-    color: #c86d51;
+    color: #e88468;
     font-weight: 800;
 }
 
 #battery.warning {
-    color: #d9822b;
+    color: #f0a854;
 }
 
 /* --- Audio & Network --- */
 #pulseaudio {
-    color: #254edb;
+    color: #7ea1ff;
 }
 
 #pulseaudio.muted {
-    color: #8c96b5;
+    color: #69759c;
 }
 
 #network {
-    color: #1a2138;
+    color: #f0f4ff;
 }
 
 #network.disconnected {
-    color: #c86d51;
+    color: #e88468;
 }
 
 /* --- System Tray --- */
 #tray {
-    padding: 4px 10px;
+    padding: 0px 6px;
 }
 
 #tray > .passive {
@@ -141,19 +145,19 @@ window#waybar {
 
 #tray > .needs-attention {
     -gtk-icon-effect: highlight;
-    background-color: rgba(200, 109, 81, 0.2);
-    border-radius: 8px;
+    background-color: rgba(232, 132, 104, 0.25);
+    border-radius: 6px;
 }
 
 /* --- SwayNC Notification Bell & Counter --- */
 #custom-swaync {
-    background: linear-gradient(135deg, #254edb, #3b63f5);
+    background: linear-gradient(135deg, #254edb, #456ef7);
     color: #ffffff;
-    border: 1.5px solid #1d3eb3;
-    padding: 4px 14px;
+    border: 1px solid #6b93ff;
+    padding: 0px 8px;
 }
 
 #custom-swaync:hover {
-    background: linear-gradient(135deg, #1d3eb3, #254edb);
+    background: linear-gradient(135deg, #355ef0, #5b82ff);
     color: #ffffff;
 }

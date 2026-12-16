@@ -5,13 +5,13 @@
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
     general = {
-	gaps_in  = 5,
-	gaps_out = 20,
+	gaps_in  = 3,
+	gaps_out = 10,
 
 	border_size = 2,
 
 	col = {
-	    active_border   = { colors = {"rgba(4d010dee)", "rgba(3a151cee)"}, angle = 45 },
+	    active_border   = { colors = {"rgba(1e4eeBee)", "rgba(96a8f8ee)"}, angle = 45 },
 	    inactive_border = "rgba(595959aa)",
 	},
 
@@ -22,11 +22,21 @@ hl.config({
 	allow_tearing = false,
 
 	layout = "dwindle",
+
+    },
+
+    scrolling = {
+        column_width = 0.5,             -- New columns spawn at 50% width
+        fullscreen_on_one_column = true,-- 1 window alone takes 100% width
+        focus_fit_method = 1,           -- 1 = fit cleanly into view (0 = always center)
+        follow_focus = 0,               -- 0 = mouse hover will NOT slide the screen
+        wrap_focus = false,             -- Stop at the ends instead of jumping to the opposite end
+        wrap_swapcol = false,           -- Stop columns from teleporting from start to end
     },
 
     decoration = {
-	rounding       = 10,
-	rounding_power = 2,
+	rounding       = 5,
+	rounding_power = 1,
 
 	-- Change transparency of focused and unfocused windows
 	active_opacity   = 0.85,
@@ -54,8 +64,6 @@ hl.config({
 	    -- variant = "drops",
 	},
 
-	 dim_inactive = true,
-	 dim_strength = 0.12
 
     },
 
@@ -86,13 +94,11 @@ hl.animation({ leaf = "layersIn",      enabled = true,  speed = 4,    bezier = "
 hl.animation({ leaf = "layersOut",     enabled = true,  speed = 1.5,  bezier = "linear",       style = "fade" })
 hl.animation({ leaf = "fadeLayersIn",  enabled = true,  speed = 1.79, bezier = "almostLinear" })
 hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 1.39, bezier = "almostLinear" })
-hl.animation({ leaf = "workspaces",    enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slide" })
-hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slide" })
-hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slide" })
+hl.animation({ leaf = "workspaces",    enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slidevert" })
+hl.animation({ leaf = "workspacesIn",  enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slidevert" })
+hl.animation({ leaf = "workspacesOut", enabled = true,  speed = 3,    bezier = "myWorkspaceBezier", style = "slidevert" })
 hl.animation({ leaf = "zoomFactor",    enabled = true,  speed = 7,    bezier = "quick" })
 hl.animation({ leaf = "monitorAdded",  enabled = false, speed = 10,   curve = "default"})
-
-
 
 
 -- Ref https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
